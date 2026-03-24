@@ -1,0 +1,8 @@
+FROM python:latest
+WORKDIR /weather_app
+COPY . .
+EXPOSE 80
+RUN pip install flask requests
+CMD ["python", "web_app_project.py"]
+
+

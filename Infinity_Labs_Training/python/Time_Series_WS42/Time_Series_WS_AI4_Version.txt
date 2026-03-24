@@ -1,0 +1,64 @@
+Keywords
+    1. Time series
+    2. Trend
+    3. Seasonality
+    4. Cyclicality
+    5. Irregularity
+    6. Forecasting 
+    7. Decomposition
+    8. Autocorrelation
+    
+Methods  
+    1. Preprocess Techniques
+        * Stationarity
+        * Differencing
+        * Detrending
+        * Deseasonalizing
+        * Moving Average
+    2. Cross Validation
+        * Sliding window
+        * Expanding window
+        * Monte carlo
+    3. Time Series Analysis Techniques
+        * Autocorrelation Analysis
+        * PACF
+        * Spectrum Analysis
+        * Rolling Correlation
+        * STL
+        * Cross-Correlation
+        * Box-Jenkins Method
+        * Granger Causality Analysis
+    4. Feature Engineering
+        * Lags
+        * Rolling window
+        * Fourier features
+
+Models
+    1. Exponential smoothing 
+    2. ARIMA vs SARIMA
+    3. Dynamic regression models
+    4. Random Forest for Time Series 
+    5. Gradient Boosting for Time Series
+    
+Questions
+    1. What is the difference between Seasonality and Cyclic variations ?
+    2. Does time series data require different models and methods 
+       than the ones used on static data, and if so why?
+    3. What is the different between one-step and multi-step Forcasting?
+    4. Can autocorrelation indicate multicollinearity ?
+    5. What are lag features and why are they essential in time series models ?
+    6. What is the difference between decomposition and analysis ?
+    7. What are the methods to impute data in a time series?
+       Why are the methods for static data insufficient?
+    8. Why do we need Spectrum Analysis ? isn't time domain enough ?
+    9. How is SARIMA different from ARIMA? How does it capture
+       seasonal data?
+    10. What defines outliers in time-series data ? how do we handle them ?
+    11. Name 3 common time-series algorithms, and explain their pros and cons.
+    12. Describe the necessary steps for EDA on time series data.
+    13. What are the metrics for forecast quality?
+    14.Advanced: is there a connection between time series and
+       signal processing?
+    
+Exercise
+    1. Solve Minimum Daily Temperatures Dataset

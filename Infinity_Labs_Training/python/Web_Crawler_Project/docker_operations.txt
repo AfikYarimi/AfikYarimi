@@ -1,0 +1,14 @@
+We will run these commands:
+
+Create docker network
+1. docker network create wiki-net
+
+Start Redis container
+2. docker run -d --name redis --network wiki-net redis:7
+
+Start RabbitMQ container
+3. docker run -d --name rabbitmq --network wiki-net rabbitmq:latest
+
+Run Crawler container
+4. docker run --rm --network wiki-net wiki-crawler
+

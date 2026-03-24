@@ -1,0 +1,35 @@
+Keywords:
+1. Time Series
+2. Forecasting
+3. Interval
+4. Seasonality
+5. Cyclic Variations
+6. Irregularity
+7. Decomposition
+8. Autocorrelation
+
+Preprocess Techniques
+1. Stationarity
+t2. Differencing 
+3. Detrending
+4. Deseasonalizing
+5. Moving Average
+
+Time Series Analysis Techniques
+1. Autocorrelation Analysis
+2. PACF
+3. Spectrum Analysis
+4. Rolling Correlation
+5. STL
+6. Cross-Correlation
+7. Box-Jenkins Method
+8. Granger Causality Analysis
+
+Questions
+1. What is the difference between Seasonality and Cyclic variations ?
+2. Does autocorrelation can indicate multicollinearity ?
+3. What is the difference between decomposition and analysis ?
+4. Why do we need Spectrum Analysis ? Doesn't time domain enough ?
+5. When will we use different time series preprocessing techniques ?
+6. What define outlier in time-series data ? how to handle them ?
+7. Name 3 common time-series algorithms, and explain their pros and cons.

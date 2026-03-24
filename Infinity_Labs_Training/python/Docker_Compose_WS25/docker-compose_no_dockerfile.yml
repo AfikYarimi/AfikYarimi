@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  web:
+    image: python:3.12-slim
+    working_dir: /weather_app
+    volumes:
+      - ./:/weather_app
+    ports:
+      - "8080:5000"
+    command: >
+      sh -c "pip install --no-cache-dir flask && python web_app_project.py"

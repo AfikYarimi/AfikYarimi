@@ -1,0 +1,27 @@
+version: '3.9'
+
+services:
+  redis:
+    image: redis:7
+    container_name: wiki-redis
+    ports:
+      - "6379:6379"
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: wiki-rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+
+  crawler:
+    build: .
+    container_name: wiki-crawler
+    environment:
+      REDIS_HOST: redis
+      RABBITMQ_HOST: rabbitmq
+      SEED_TITLE: ישראל
+      WORKERS: 6
+    depends_on:
+      - redis
+      - rabbitmq

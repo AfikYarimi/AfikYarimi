@@ -1,0 +1,70 @@
+Tables_in_SQL_Analytics|Table_type|
+-----------------------+----------+
+assessments            |BASE TABLE|
+courses                |BASE TABLE|
+studentAssessment      |BASE TABLE|
+studentInfo            |BASE TABLE|
+studentRegistration    |BASE TABLE|
+studentVle             |BASE TABLE|
+vle                    |BASE TABLE|
+
+
+ASSESSMENTS TABLE
+Field            |Type       |Null|Key|Default|Extra|
+-----------------+-----------+----+---+-------+-----+
+code_module      |varchar(50)|YES |   |       |     |
+code_presentation|varchar(50)|YES |   |       |     |
+id_assessment    |int        |YES |   |       |     |
+assessment_type  |varchar(50)|YES |   |       |     |
+date             |int        |YES |   |       |     |
+weight           |double     |YES |   |       |     |
+
+
+STUDENT ASSESSMENT TABLE
+Field                     |Type       |Null|Key|Default|Extra|
+--------------------------+-----------+----+---+-------+-----+
+code_module               |varchar(50)|YES |   |       |     |
+code_presentation         |varchar(50)|YES |   |       |     |
+module_presentation_length|int        |YES |   |       |     |
+
+
+STUDENT INFO TABLE
+Field         |Type|Null|Key|Default|Extra|
+--------------+----+----+---+-------+-----+
+id_assessment |int |YES |   |       |     |
+id_student    |int |YES |   |       |     |
+date_submitted|int |YES |   |       |     |
+is_banked     |int |YES |   |       |     |
+score         |int |YES |   |       |     |
+
+
+STUDENT REGISTRATION TABLE
+Field              |Type       |Null|Key|Default|Extra|
+-------------------+-----------+----+---+-------+-----+
+code_module        |varchar(50)|YES |   |       |     |
+code_presentation  |varchar(50)|YES |   |       |     |
+id_student         |int        |YES |   |       |     |
+date_registration  |int        |YES |   |       |     |
+date_unregistration|int        |YES |   |       |     |
+
+
+STUDENT VLE TABLE
+Field            |Type       |Null|Key|Default|Extra|
+-----------------+-----------+----+---+-------+-----+
+code_module      |varchar(50)|YES |   |       |     |
+code_presentation|varchar(50)|YES |   |       |     |
+id_student       |int        |YES |   |       |     |
+id_site          |int        |YES |   |       |     |
+date             |int        |YES |   |       |     |
+sum_click        |int        |YES |   |       |     |
+
+
+VLE TABLE
+Field            |Type       |Null|Key|Default|Extra|
+-----------------+-----------+----+---+-------+-----+
+id_site          |int        |YES |   |       |     |
+code_module      |varchar(50)|YES |   |       |     |
+code_presentation|varchar(50)|YES |   |       |     |
+activity_type    |varchar(50)|YES |   |       |     |
+week_from        |varchar(50)|YES |   |       |     |
+week_to          |varchar(50)|YES |   |       |     |

@@ -1,0 +1,13 @@
+# Stage 1: Build
+FROM python:latest AS builder
+WORKDIR /build
+COPY . .
+RUN python -m venv /venv && /venv/bin/pip install --no-cache-dir flask requests
+
+# Stage 2: Runtime
+FROM python:slim
+WORKDIR /weather_app
+COPY --from=builder /venv /venv
+COPY --from=builder /build .
+EXPOSE 80
+CMD ["python", "web_app_project.py"]

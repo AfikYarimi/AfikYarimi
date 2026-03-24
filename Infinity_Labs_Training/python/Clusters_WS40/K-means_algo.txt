@@ -1,0 +1,4 @@
+1. Choose initial centroids randomly - initial cluster centers.
+2. Assign points to nearest centroid - forming clusters.
+3. Recalculate centroids as the mean of the points assigned to this cluster.
+4. Repeat until stabilize - centroids do not change after the next iter (or minority change).

@@ -1,0 +1,5 @@
+FROM ubuntu:latest
+RUN apt-get update && apt-get install -y bash
+COPY print_colleagues.sh /usr/local/bin/print_colleagues.sh
+RUN chmod +x /usr/local/bin/print_colleagues.sh
+CMD ["/usr/local/bin/print_colleagues.sh"]

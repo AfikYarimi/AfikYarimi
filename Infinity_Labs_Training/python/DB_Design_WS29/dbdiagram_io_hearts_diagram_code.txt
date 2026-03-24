@@ -1,0 +1,36 @@
+Table Players {
+  PlayerID TINYINT_UNSIGNED [pk]
+  Name VARCHAR(50) [not null]
+}
+
+Table Cards{
+  CardID TINYINT_UNSIGNED [pk]
+  Suit CHAR(1) [note: 'Values: [\'C\',\'D\',\'H\',\'S\']']
+  Value TINYINT_UNSIGNED [note: 'Range: [2,13]']
+  PointsValue TINYINT_UNSIGNED [default: 0, note: '1 or 13']
+  PlayerID TINYINT_UNSIGNED [ref: > Players.PlayerID]
+  IsOnTable BOOLEAN [default: 0]
+}
+
+Table CardsWon{
+  PlayerID TINYINT_UNSIGNED [pk, ref: > Players.PlayerID]
+  CardID TINYINT_UNSIGNED [pk, ref: - Cards.CardID]
+}
+
+Table CurrentPoints{
+  PlayerID TINYINT_UNSIGNED [pk, ref: - Players.PlayerID]
+  Points TINYINT_UNSIGNED [default: 0, note: 'Values: <= 26']
+}
+
+TABLE TotalPoints{
+  PlayerID TINYINT_UNSIGNED [pk, ref: - Players.PlayerID]
+  Points TINYINT_UNSIGNED [default: 0, note: 'Values: <= 125']
+}
+
+Table HeartsLogs{
+  LogID INT_UNSIGNED [pk]
+  Timestamp DATETIME [default: 'CURRENT_TIMESTAMP']
+  Action VARCHAR(200)
+  PlayerID TINYINT_UNSIGNED [ref: > Players.PlayerID]
+  CardID TINYINT_UNSIGNED [ref: > Cards.CardID]
+}

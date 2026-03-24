@@ -1,0 +1,11 @@
+#Duplicate symbol (int i_am_duplicate) error message:
+/usr/bin/ld: SecondFile.o:(.data+0x0): multiple definition of `i_am_duplicate'; FirstFile.o:(.data+0x0): first defined here
+
+#Duplicate main error message:
+/usr/bin/ld: SecondFile.o: in function `main':
+SecondFile.c:(.text+0x0): multiple definition of `main'; FirstFile.o:FirstFile.c:(.text+0x0): first defined here
+
+#Missing symbol error message:
+/usr/bin/ld: FirstFile.o: in function `main':
+FirstFile.c:(.text+0x39): undefined reference to `sub'
+

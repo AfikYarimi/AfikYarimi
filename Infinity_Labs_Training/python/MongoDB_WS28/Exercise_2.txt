@@ -1,0 +1,8 @@
+2. db.restaurants.find({}, {restaurant_id:1, name:1, borough:1, cuisine:1})
+3. db.restaurants.find({borough: 'Bronx'})
+4. db.restaurants.find({borough: 'Bronx'}).limit(5)
+5. db.restaurants.find({$and: [{grades: {$ne: []}}, {$nor: [{grades: { $elemMatch: {score: { $lte: 80 }, } } }] }]})
+   db.restaurants.find({'grades.score': {$gt: 80, $lt: 100} })
+6. db.restaurants.find({cuisine: {$ne: 'American'}, 'grades.grade': {$eq: 'A'}, borough: {$ne: 'Brooklyn'} }).sort({cuisine: -1})
+7. db.restaurants.find({name: /^Wil/},{restaurant_id:1, name:1, borough:1, cuisine:1})
+8. db.restaurants.find({borough: {$in: ['Staten Island', 'Queens', 'Bronx', 'Brooklyn']}},{restaurant_id:1, name:1, borough:1, cuisine:1})
